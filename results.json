@@ -1,0 +1,37 @@
+{
+  "visits": 99343,
+  "patients": 69990,
+  "readmitted_within_30_days": 0.114,
+  "test_visits": 19802,
+  "chosen_settings": {
+    "max_depth": 4,
+    "learning_rate": 0.03,
+    "n_estimators": 800
+  },
+  "logistic_regression": {
+    "roc_auc": 0.665,
+    "pr_auc": 0.22,
+    "readmissions_in_riskiest_20pct": 0.387
+  },
+  "xgboost": {
+    "roc_auc": 0.674,
+    "pr_auc": 0.239,
+    "readmissions_in_riskiest_20pct": 0.392
+  },
+  "auc_gain_95pct_interval": [
+    0.005,
+    0.015
+  ],
+  "top_features": [
+    "discharge_disposition_id",
+    "number_inpatient",
+    "prior_visits",
+    "diag_1_group",
+    "age_mid",
+    "number_diagnoses",
+    "medical_specialty",
+    "num_medications",
+    "time_in_hospital",
+    "diabetesMed"
+  ]
+}
